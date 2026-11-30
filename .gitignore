@@ -1,0 +1,51 @@
+# ==============================================================================
+# 1. Credentials, Keys & Local Environment Configs
+# ==============================================================================
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+config.local.php
+client_secret.json
+wpa_supplicant.conf
+ssh
+*.pem
+*.key
+*.bat
+
+# ==============================================================================
+# 2. Laporan, Diagram, Dokumentasi Internal & Data Pengujian
+# ==============================================================================
+*.docx
+*.doc
+*.pdf
+*.drawio
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.sql
+*.csv
+Animasi/
+ilustrasi_ppt/
+PANDUAN_RASPBERRY_PI.md
+
+# ==============================================================================
+# 3. Build Artifacts, Dependencies & Runtime Temp Files
+# ==============================================================================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+capture/
+MODEL_BARU/
+best_lama_backup.pt
+live_frame.*
+.DS_Store
+Thumbs.db
